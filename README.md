@@ -24,7 +24,6 @@ I build modern websites, interactive dashboards and practical digital solutions 
 - CSS3
 - JavaScript
 - Git & GitHub
-- Netlify
 - AI Development Tools
 
 ---
